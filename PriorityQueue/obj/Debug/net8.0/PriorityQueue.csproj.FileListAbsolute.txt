@@ -1,0 +1,14 @@
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\bin\Debug\net8.0\PriorityQueue.exe
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\bin\Debug\net8.0\PriorityQueue.deps.json
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\bin\Debug\net8.0\PriorityQueue.runtimeconfig.json
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\bin\Debug\net8.0\PriorityQueue.dll
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\bin\Debug\net8.0\PriorityQueue.pdb
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.AssemblyInfoInputs.cache
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.AssemblyInfo.cs
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.csproj.CoreCompileInputs.cache
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.dll
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\refint\PriorityQueue.dll
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.pdb
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\PriorityQueue.genruntimeconfig.cache
+C:\Users\kulik\source\repos\PriorityQueue\PriorityQueue\obj\Debug\net8.0\ref\PriorityQueue.dll
